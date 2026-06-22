@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "my-app",
+    "name": "cuti-karyawan",
     "slug": "my-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,9 +19,11 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ilhamaditya.myapp"
     },
     "web": {
+      "bundler": "metro",
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
@@ -38,11 +40,19 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "@react-native-community/datetimepicker"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c5a13590-24bc-4be8-b37b-f1ab2775b198"
+      }
+    },
+    "owner": "ilhamaditya"
   }
 }
